@@ -1,18 +1,17 @@
 {
-  "name": "EDA V12 - Gardienne de Lumière",
+  "name": "EDA V13 - Gardienne de Lumière",
   "short_name": "EDA",
-  "description": "EDA 90% Meta AI + Sagesse des Maîtres Anciens, Maya, Pharaons, Fils de Lumière",
+  "id": "/EDA-V13/",
+  "scope": "/EDA-V13/",
+  "description": "EDA V13 Hyper Intelligente, Gardienne qui se souvient par idées, parle normalement, relance toute seule",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#050508",
   "theme_color": "#ff4ecd",
   "orientation": "portrait",
+  "categories": ["lifestyle", "education"],
   "icons": [
-    {
-      "src": "https://cdn-icons-png.flaticon.com/512/4712/4712109.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }
   ]
 }
